@@ -1,0 +1,14 @@
+//students.xml                                                                                                                                                                                                                                  <?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="students.xsl"?>
+<students>
+    <student>
+        <name>Ridhya</name>
+        <department>CSE</department>
+        <marks>90</marks>
+    </student>
+    <student>
+        <name>Arun</name>
+        <department>ECE</department>
+        <marks>85</marks>
+    </student>
+</students>
